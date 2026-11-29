@@ -115,11 +115,11 @@ proxy-groups:
   - {name: 📰 Immortal, type: select, proxies: [♻️ 香港自动, 🔯 香港故转, 🇭🇰 香港节点, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点]}
   - {name: 📰 Immortal-日本优先, type: select, proxies: [🇯🇵 日本节点, ♻️ 日本自动, 🔯 日本故转, 🚀 默认代理, 🌐 全部节点]}
   # --- 1. 业务应用分组 ---
-  - {name: 🚀 默认代理, type: select, proxies: [♻️ 自动选择, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
+  - {name: 🚀 默认代理, type: select, proxies: [♻️ 自动选择, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连, 高倍速率节点]}
   - {name: 🎬 MoviePilot, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
   - {name: 📹 YouTube, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
   - {name: 🍀 Google, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🤖 ChatGPT, type: select, proxies: [♻️ 美国自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动]}
+  - {name: 🤖 ChatGPT, type: select, proxies: [♻️ 美国自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, 高倍速率节点]}
   - {name: 👨🏿‍💻 GitHub, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
   - {name: 🐬 OneDrive, type: select, hidden: true, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
   - {name: 🪟 Microsoft, type: select, hidden: true, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
@@ -132,53 +132,54 @@ proxy-groups:
   - {name: 🐟 漏网之鱼, type: select, proxies: [直连, 🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点]}
   
   # --- 2. 地区节点分组 ---
-  - {name: 🇭🇰 香港节点, type: select, include-all: true, filter: "(?i)港|hk|hongkong|hong kong"}
-  - {name: 🇯🇵 日本节点, type: select, include-all: true, filter: "(?i)日|jp|japan"}
-  - {name: 🇸🇬 狮城节点, type: select, include-all: true, filter: "(?i)新加坡|坡|狮城|SG|Singapore"}
-  - {name: 🇹🇼 台湾节点, type: select, include-all: true, filter: "(?i)台|tw|taiwan"}
-  - {name: 🇺🇲 美国节点, type: select, include-all: true, filter: "(?i)美|us|unitedstates|united states"}
-  - {name: 🇨🇦 加拿大节点, type: select, include-all: true, filter: "(?i)加|ca|canada"}
-  - {name: 🇲🇾 马来节点, type: select, include-all: true, filter: "(?i)马|马来|my|malaysia"}
-  - {name: 🇬🇧 英国节点, type: select, include-all: true, filter: "(?i)英|uk|unitedkingdom|united kingdom"}
-  - {name: 🇫🇷 法国节点, type: select, include-all: true, filter: "(?i)法|fr|france"}
-  - {name: 🇩🇪 德国节点, type: select, include-all: true, filter: "(?i)德|de|germany"}
-  - {name: 🇰🇷 韩国节点, type: select, include-all: true, filter: "(?i)韩|kr|korea"}
-  - {name: 🇹🇷 土耳其节点, type: select, include-all: true, filter: "(?i)土耳其|tr|turkey"}
-  - {name: 🇹🇭 泰国节点, type: select, include-all: true, filter: "(?i)泰|th|thailand"}
-  - {name: 🌍 其他地区, type: select, include-all: true, filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
+  - {name: 高倍速率节点, type: select, include-all: true, filter: '(?i)高倍|3\s*[x×倍]|三倍'}
+  - {name: 🇭🇰 香港节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)港|hk|hongkong|hong kong"}
+  - {name: 🇯🇵 日本节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)日|jp|japan"}
+  - {name: 🇸🇬 狮城节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)新加坡|坡|狮城|SG|Singapore"}
+  - {name: 🇹🇼 台湾节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)台|tw|taiwan"}
+  - {name: 🇺🇲 美国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)美|us|unitedstates|united states"}
+  - {name: 🇨🇦 加拿大节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)加|ca|canada"}
+  - {name: 🇲🇾 马来节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)马|马来|my|malaysia"}
+  - {name: 🇬🇧 英国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)英|uk|unitedkingdom|united kingdom"}
+  - {name: 🇫🇷 法国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)法|fr|france"}
+  - {name: 🇩🇪 德国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)德|de|germany"}
+  - {name: 🇰🇷 韩国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)韩|kr|korea"}
+  - {name: 🇹🇷 土耳其节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)土耳其|tr|turkey"}
+  - {name: 🇹🇭 泰国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)泰|th|thailand"}
+  - {name: 🌍 其他地区, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
   
   # --- 3. 故转（故障转移）系列分组 ---
-  - {name: 🔯 香港故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 日本故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$" }
-  - {name: 🔯 狮城故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?i)新加坡|坡|狮城|SG|Singapore" }
-  - {name: 🔯 美国故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$" }
-  - {name: 🔯 台湾故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 韩国故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(韩|KR|(?i)Korea))^((?!(港|台|日|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 加拿大故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(加|CA|(?i)Canada))^((?!(港|台|日|韩|新|美|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 马来故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(马|马来|MY|(?i)Malaysia))^((?!(港|台|日|韩|新|美|加|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 英国故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(英|UK|(?i)Kingdom))^((?!(港|台|日|韩|新|美|加|马|法|德|土|泰)).)*$"}
-  - {name: 🔯 法国故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(法|FR|(?i)France))^((?!(港|台|日|韩|新|美|加|马|英|德|土|泰)).)*$"}
-  - {name: 🔯 德国故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(德|DE|(?i)Germany))^((?!(港|台|日|韩|新|美|加|马|英|法|土|泰)).)*$"}
-  - {name: 🔯 土耳其故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(土耳其|TR|(?i)Turkey))^((?!(港|台|日|韩|新|美|加|马|英|法|德|泰)).)*$"}
-  - {name: 🔯 泰国故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(泰|TH|(?i)Thailand))^((?!(港|台|日|韩|新|美|加|马|英|法|德|土)).)*$"}
-  - {name: 🔯 其他故转, type: fallback, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
+  - {name: 🔯 香港故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$"}
+  - {name: 🔯 日本故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$" }
+  - {name: 🔯 狮城故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?i)新加坡|坡|狮城|SG|Singapore" }
+  - {name: 🔯 美国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$" }
+  - {name: 🔯 台湾故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美|加|马|英|法|德|土|泰)).)*$"}
+  - {name: 🔯 韩国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(韩|KR|(?i)Korea))^((?!(港|台|日|新|美|加|马|英|法|德|土|泰)).)*$"}
+  - {name: 🔯 加拿大故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(加|CA|(?i)Canada))^((?!(港|台|日|韩|新|美|马|英|法|德|土|泰)).)*$"}
+  - {name: 🔯 马来故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(马|马来|MY|(?i)Malaysia))^((?!(港|台|日|韩|新|美|加|英|法|德|土|泰)).)*$"}
+  - {name: 🔯 英国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(英|UK|(?i)Kingdom))^((?!(港|台|日|韩|新|美|加|马|法|德|土|泰)).)*$"}
+  - {name: 🔯 法国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(法|FR|(?i)France))^((?!(港|台|日|韩|新|美|加|马|英|德|土|泰)).)*$"}
+  - {name: 🔯 德国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(德|DE|(?i)Germany))^((?!(港|台|日|韩|新|美|加|马|英|法|土|泰)).)*$"}
+  - {name: 🔯 土耳其故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(土耳其|TR|(?i)Turkey))^((?!(港|台|日|韩|新|美|加|马|英|法|德|泰)).)*$"}
+  - {name: 🔯 泰国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(泰|TH|(?i)Thailand))^((?!(港|台|日|韩|新|美|加|马|英|法|德|土)).)*$"}
+  - {name: 🔯 其他故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
   
   # --- 4. 自动测速系列分组 ---
-  - {name: ♻️ 自动选择, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(直连)).)*$"}
-  - {name: ♻️ 香港自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 日本自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$" }
-  - {name: ♻️ 狮城自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?i)新加坡|坡|狮城|SG|Singapore" }
-  - {name: ♻️ 美国自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 台湾自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 韩国自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(韩|KR|(?i)Korea))^((?!(港|台|日|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 加拿大自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(加|CA|(?i)Canada))^((?!(港|台|日|韩|新|美|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 马来自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(马|马来|MY|(?i)Malaysia))^((?!(港|台|日|韩|新|美|加|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 英国自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(英|UK|(?i)Kingdom))^((?!(港|台|日|韩|新|美|加|马|法|德|土|泰)).)*$"}
-  - {name: ♻️ 法国自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(法|FR|(?i)France))^((?!(港|台|日|韩|新|美|加|马|英|德|土|泰)).)*$"}
-  - {name: ♻️ 德国自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(德|DE|(?i)Germany))^((?!(港|台|日|韩|新|美|加|马|英|法|土|泰)).)*$"}
-  - {name: ♻️ 土耳其自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(土耳其|TR|(?i)Turkey))^((?!(港|台|日|韩|新|美|加|马|英|法|德|泰)).)*$"}
-  - {name: ♻️ 泰国自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(泰|TH|(?i)Thailand))^((?!(港|台|日|韩|新|美|加|马|英|法|德|土)).)*$"}
-  - {name: ♻️ 其他自动, type: url-test, hidden: true, include-all: true, tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
+  - {name: ♻️ 自动选择, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(直连)).)*$"}
+  - {name: ♻️ 香港自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$"}
+  - {name: ♻️ 日本自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$" }
+  - {name: ♻️ 狮城自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?i)新加坡|坡|狮城|SG|Singapore" }
+  - {name: ♻️ 美国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$"}
+  - {name: ♻️ 台湾自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美|加|马|英|法|德|土|泰)).)*$"}
+  - {name: ♻️ 韩国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(韩|KR|(?i)Korea))^((?!(港|台|日|新|美|加|马|英|法|德|土|泰)).)*$"}
+  - {name: ♻️ 加拿大自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(加|CA|(?i)Canada))^((?!(港|台|日|韩|新|美|马|英|法|德|土|泰)).)*$"}
+  - {name: ♻️ 马来自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(马|马来|MY|(?i)Malaysia))^((?!(港|台|日|韩|新|美|加|英|法|德|土|泰)).)*$"}
+  - {name: ♻️ 英国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(英|UK|(?i)Kingdom))^((?!(港|台|日|韩|新|美|加|马|法|德|土|泰)).)*$"}
+  - {name: ♻️ 法国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(法|FR|(?i)France))^((?!(港|台|日|韩|新|美|加|马|英|德|土|泰)).)*$"}
+  - {name: ♻️ 德国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(德|DE|(?i)Germany))^((?!(港|台|日|韩|新|美|加|马|英|法|土|泰)).)*$"}
+  - {name: ♻️ 土耳其自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(土耳其|TR|(?i)Turkey))^((?!(港|台|日|韩|新|美|加|马|英|法|德|泰)).)*$"}
+  - {name: ♻️ 泰国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(泰|TH|(?i)Thailand))^((?!(港|台|日|韩|新|美|加|马|英|法|德|土)).)*$"}
+  - {name: ♻️ 其他自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
   
   # --- 5. 兜底全局分组 ---
   - {name: 🌐 全部节点, type: select, include-all: true}
