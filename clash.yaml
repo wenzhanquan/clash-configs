@@ -199,6 +199,7 @@ proxy-groups:
   - 🇺🇲 美国节点
   - 🌍 其他节点
   - 🌐 全部节点
+  - 高倍速率节点
   - 直连
 - name: 🤖 ChatGPT
   type: select
@@ -339,22 +340,22 @@ proxy-groups:
 - name: 🇭🇰 香港节点
   type: select
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
   filter: (?i)港|hk|hongkong|hong kong
 - name: 🇯🇵 日本节点
   type: select
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
   filter: (?i)日|jp|japan
 - name: 🇺🇲 美国节点
   type: select
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
   filter: (?i)美|us|unitedstates|united states
 - name: 🇸🇬 狮城节点
   type: select
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
   filter: (?i)新加坡|坡|狮城|SG|Singapore
 - name: 高倍速率节点
   type: select
@@ -363,7 +364,7 @@ proxy-groups:
 - name: 🌍 其他节点
   type: select
   include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|最新官网|客服|邮箱|剩余|到期|直连
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
 - name: 🐬 OneDrive
   type: select
   hidden: true
@@ -460,8 +461,8 @@ proxy-groups:
   type: fallback
   hidden: true
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
@@ -469,8 +470,8 @@ proxy-groups:
   type: fallback
   hidden: true
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
@@ -478,8 +479,8 @@ proxy-groups:
   type: fallback
   hidden: true
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?i)新加坡|坡|狮城|SG|Singapore
@@ -487,20 +488,20 @@ proxy-groups:
   type: fallback
   hidden: true
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
 - name: 🌐 全部节点
   type: select
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
   hidden: true
 - name: 🔯 其他节点故转
   type: fallback
   include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|最新官网|客服|邮箱|剩余|到期|直连
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
   hidden: true
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -515,8 +516,8 @@ proxy-groups:
   type: url-test
   hidden: false
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: ^((?!(直连)).)*$
@@ -524,8 +525,8 @@ proxy-groups:
   type: url-test
   hidden: false
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
@@ -533,8 +534,8 @@ proxy-groups:
   type: url-test
   hidden: false
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
@@ -542,8 +543,8 @@ proxy-groups:
   type: url-test
   hidden: false
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
@@ -551,8 +552,8 @@ proxy-groups:
   type: url-test
   hidden: false
   include-all: true
-  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
-  tolerance: 20
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
   interval: 300
   url: https://www.gstatic.com/generate_204
   filter: (?i)新加坡|坡|狮城|SG|Singapore
@@ -563,15 +564,15 @@ proxy-groups:
   hidden: false
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 20
+  tolerance: 50
 - name: ♻️ 其他节点自动
   type: url-test
   include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|最新官网|客服|邮箱|剩余|到期|直连
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
   hidden: false
   url: https://www.gstatic.com/generate_204
   interval: 300
-  tolerance: 20
+  tolerance: 50
 
 # 路由规则在本文件直接维护；第一条为本地域名 16666 端口直连。
 rules:
@@ -580,7 +581,7 @@ rules:
 - RULE-SET,immortal-proxy,📰 Immortal
 - RULE-SET,adult-sites,🍑 成人内容 (日本优先)
 - RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
-- RULE-SET,google-ai,♻️ 美国自动
+- RULE-SET,google-ai,🍀 Google
 - RULE-SET,moviepilot-proxy,🎬 MoviePilot
 - RULE-SET,hongkong-proxy,♻️ 香港自动
 - RULE-SET,shicheng-proxy,♻️ 狮城自动
