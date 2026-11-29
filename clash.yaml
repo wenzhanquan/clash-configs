@@ -182,7 +182,7 @@ proxy-groups:
   - {name: ♻️ 其他自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
   
   # --- 5. 兜底全局分组 ---
-  - {name: 🌐 全部节点, type: select, include-all: true}
+  - {name: 🌐 全部节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍'}
 
 # 规则匹配
 rules:
