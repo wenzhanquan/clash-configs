@@ -1,9 +1,12 @@
+# 公开脱敏模板：机场订阅地址及认证信息已清空。
+# example.com 和 192.0.2.1 为示例值，请按实际部署填写。
 # 必读！
 # 注意规则在满足自己需求情况下，尽量做到精简，不要过度复杂，以免影响性能。
 # 跑裸核用户请自行去掉下方控制面板模块的注释。
 # 机场订阅，如果有多个，复制一份Airport1的配置，注意名字不要和Airport1重复
 proxy-providers:
   Airport1:
+  #机场跳转链接备份https://ok.riolu.work
     url: ""
     type: http
     interval: 86400
@@ -111,154 +114,682 @@ dns:
     - https://dns.alidns.com/dns-query#h3=true 
  
 # 出站策略
+# 分组在本文件直接维护：常用服务 → 地区 → 自动选择；GLOBAL 由内核追加。
 proxy-groups:
-  - {name: 📰 Immortal, type: select, proxies: [♻️ 香港自动, 🔯 香港故转, 🇭🇰 香港节点, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, 🚀 默认代理, 🌐 全部节点]}
-  - {name: 📰 Immortal-日本优先, type: select, proxies: [🇯🇵 日本节点, ♻️ 日本自动, 🔯 日本故转, 🚀 默认代理, 🌐 全部节点]}
-  # --- 1. 业务应用分组 ---
-  - {name: 🚀 默认代理, type: select, proxies: [♻️ 自动选择, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连, 高倍速率节点]}
-  - {name: 🎬 MoviePilot, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 📹 YouTube, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🍀 Google, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🤖 ChatGPT, type: select, proxies: [♻️ 美国自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, 高倍速率节点]}
-  - {name: 👨🏿‍💻 GitHub, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🐬 OneDrive, type: select, hidden: true, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🪟 Microsoft, type: select, hidden: true, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🎵 TikTok, type: select, hidden: true, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 📲 Telegram, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🎥 NETFLIX, type: select, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 💶 PayPal, type: select, hidden: true, proxies: [🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点, 直连]}
-  - {name: 🍑 成人内容 (日本优先), type: select, proxies: [🇯🇵 日本节点, 🔯 日本故转, ♻️ 日本自动, 🚀 默认代理, 🌐 全部节点]}
-  - {name: 🚫 成人内容 (屏蔽日本), type: select, proxies: [🇭🇰 香港节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🔯 香港故转, 🔯 狮城故转, 🔯 美国故转, ♻️ 香港自动, ♻️ 狮城自动, ♻️ 美国自动]}
-  - {name: 🐟 漏网之鱼, type: select, proxies: [直连, 🚀 默认代理, 🔯 香港故转, 🔯 日本故转, 🔯 狮城故转, 🔯 美国故转, 🔯 台湾故转, 🔯 韩国故转, 🔯 加拿大故转, 🔯 马来故转, 🔯 英国故转, 🔯 法国故转, 🔯 德国故转, 🔯 土耳其故转, 🔯 泰国故转, 🔯 其他故转, ♻️ 自动选择, ♻️ 香港自动, ♻️ 日本自动, ♻️ 狮城自动, ♻️ 美国自动, ♻️ 台湾自动, ♻️ 韩国自动, ♻️ 加拿大自动, ♻️ 马来自动, ♻️ 英国自动, ♻️ 法国自动, ♻️ 德国自动, ♻️ 土耳其自动, ♻️ 泰国自动, ♻️ 其他自动, 🇭🇰 香港节点, 🇯🇵 日本节点, 🇸🇬 狮城节点, 🇺🇲 美国节点, 🇹🇼 台湾节点, 🇰🇷 韩国节点, 🇨🇦 加拿大节点, 🇲🇾 马来节点, 🇬🇧 英国节点, 🇫🇷 法国节点, 🇩🇪 德国节点, 🇹🇷 土耳其节点, 🇹🇭 泰国节点, 🌍 其他地区, 🌐 全部节点]}
-  
-  # --- 2. 地区节点分组 ---
-  - {name: 高倍速率节点, type: select, include-all: true, filter: '(?i)高倍|3\s*[x×倍]|三倍'}
-  - {name: 🇭🇰 香港节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)港|hk|hongkong|hong kong"}
-  - {name: 🇯🇵 日本节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)日|jp|japan"}
-  - {name: 🇸🇬 狮城节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)新加坡|坡|狮城|SG|Singapore"}
-  - {name: 🇹🇼 台湾节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)台|tw|taiwan"}
-  - {name: 🇺🇲 美国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)美|us|unitedstates|united states"}
-  - {name: 🇨🇦 加拿大节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)加|ca|canada"}
-  - {name: 🇲🇾 马来节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)马|马来|my|malaysia"}
-  - {name: 🇬🇧 英国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)英|uk|unitedkingdom|united kingdom"}
-  - {name: 🇫🇷 法国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)法|fr|france"}
-  - {name: 🇩🇪 德国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)德|de|germany"}
-  - {name: 🇰🇷 韩国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)韩|kr|korea"}
-  - {name: 🇹🇷 土耳其节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)土耳其|tr|turkey"}
-  - {name: 🇹🇭 泰国节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "(?i)泰|th|thailand"}
-  - {name: 🌍 其他地区, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
-  
-  # --- 3. 故转（故障转移）系列分组 ---
-  - {name: 🔯 香港故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 日本故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$" }
-  - {name: 🔯 狮城故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?i)新加坡|坡|狮城|SG|Singapore" }
-  - {name: 🔯 美国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$" }
-  - {name: 🔯 台湾故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 韩国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(韩|KR|(?i)Korea))^((?!(港|台|日|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 加拿大故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(加|CA|(?i)Canada))^((?!(港|台|日|韩|新|美|马|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 马来故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(马|马来|MY|(?i)Malaysia))^((?!(港|台|日|韩|新|美|加|英|法|德|土|泰)).)*$"}
-  - {name: 🔯 英国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(英|UK|(?i)Kingdom))^((?!(港|台|日|韩|新|美|加|马|法|德|土|泰)).)*$"}
-  - {name: 🔯 法国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(法|FR|(?i)France))^((?!(港|台|日|韩|新|美|加|马|英|德|土|泰)).)*$"}
-  - {name: 🔯 德国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(德|DE|(?i)Germany))^((?!(港|台|日|韩|新|美|加|马|英|法|土|泰)).)*$"}
-  - {name: 🔯 土耳其故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(土耳其|TR|(?i)Turkey))^((?!(港|台|日|韩|新|美|加|马|英|法|德|泰)).)*$"}
-  - {name: 🔯 泰国故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(泰|TH|(?i)Thailand))^((?!(港|台|日|韩|新|美|加|马|英|法|德|土)).)*$"}
-  - {name: 🔯 其他故转, type: fallback, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
-  
-  # --- 4. 自动测速系列分组 ---
-  - {name: ♻️ 自动选择, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(直连)).)*$"}
-  - {name: ♻️ 香港自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 日本自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$" }
-  - {name: ♻️ 狮城自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?i)新加坡|坡|狮城|SG|Singapore" }
-  - {name: ♻️ 美国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 台湾自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(台|TW|(?i)Taiwan))^((?!(港|日|韩|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 韩国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(韩|KR|(?i)Korea))^((?!(港|台|日|新|美|加|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 加拿大自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(加|CA|(?i)Canada))^((?!(港|台|日|韩|新|美|马|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 马来自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(马|马来|MY|(?i)Malaysia))^((?!(港|台|日|韩|新|美|加|英|法|德|土|泰)).)*$"}
-  - {name: ♻️ 英国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(英|UK|(?i)Kingdom))^((?!(港|台|日|韩|新|美|加|马|法|德|土|泰)).)*$"}
-  - {name: ♻️ 法国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(法|FR|(?i)France))^((?!(港|台|日|韩|新|美|加|马|英|德|土|泰)).)*$"}
-  - {name: ♻️ 德国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(德|DE|(?i)Germany))^((?!(港|台|日|韩|新|美|加|马|英|法|土|泰)).)*$"}
-  - {name: ♻️ 土耳其自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(土耳其|TR|(?i)Turkey))^((?!(港|台|日|韩|新|美|加|马|英|法|德|泰)).)*$"}
-  - {name: ♻️ 泰国自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "(?=.*(泰|TH|(?i)Thailand))^((?!(港|台|日|韩|新|美|加|马|英|法|德|土)).)*$"}
-  - {name: ♻️ 其他自动, type: url-test, hidden: true, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍', tolerance: 20, interval: 300, url: "https://www.gstatic.com/generate_204", filter: "^((?!(港|HK|日|JP|新|坡|狮城|SG|台|TW|美|US|加|CA|马|MY|英|UK|法|FR|德|DE|韩|KR|土|TR|泰|TH|直连)).)*$"}
-  
-  # --- 5. 兜底全局分组 ---
-  - {name: 🌐 全部节点, type: select, include-all: true, exclude-filter: '(?i)高倍|3\s*[x×倍]|三倍'}
+- name: 🚀 默认代理
+  type: select
+  proxies:
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 美国自动
+  - ♻️ 狮城自动
+  - ♻️ 高倍速率自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 高倍速率节点
+  - 直连
+- name: 🎬 MoviePilot
+  type: select
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 📹 YouTube
+  type: select
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🍀 Google
+  type: select
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🤖 ChatGPT
+  type: select
+  proxies:
+  - ♻️ 美国自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 其他节点自动
+  - 高倍速率节点
+- name: 👨🏿‍💻 GitHub
+  type: select
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 📲 Telegram
+  type: select
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🎥 NETFLIX
+  type: select
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🍑 成人内容 (日本优先)
+  type: select
+  proxies:
+  - 🇯🇵 日本节点
+  - 🔯 日本故转
+  - ♻️ 日本自动
+  - 🚀 默认代理
+  - 🌐 全部节点
+- name: 🚫 成人内容 (屏蔽日本)
+  type: select
+  proxies:
+  - 🇭🇰 香港节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🔯 香港故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - ♻️ 香港自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+- name: 🐟 漏网之鱼
+  type: select
+  proxies:
+  - 直连
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+- name: 📰 Immortal
+  type: select
+  proxies:
+  - ♻️ 香港自动
+  - 🔯 香港故转
+  - 🇭🇰 香港节点
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - 🚀 默认代理
+  - 🌐 全部节点
+- name: 📰 Immortal-日本优先
+  type: select
+  proxies:
+  - 🇯🇵 日本节点
+  - ♻️ 日本自动
+  - 🔯 日本故转
+  - 🚀 默认代理
+  - 🌐 全部节点
+- name: 🇭🇰 香港节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  filter: (?i)港|hk|hongkong|hong kong
+- name: 🇯🇵 日本节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  filter: (?i)日|jp|japan
+- name: 🇺🇲 美国节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  filter: (?i)美|us|unitedstates|united states
+- name: 🇸🇬 狮城节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  filter: (?i)新加坡|坡|狮城|SG|Singapore
+- name: 高倍速率节点
+  type: select
+  include-all: true
+  filter: (?i)高倍|3\s*[x×倍]|三倍
+- name: 🌍 其他节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|最新官网|客服|邮箱|剩余|到期|直连
+- name: 🐬 OneDrive
+  type: select
+  hidden: true
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🪟 Microsoft
+  type: select
+  hidden: true
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🎵 TikTok
+  type: select
+  hidden: true
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 💶 PayPal
+  type: select
+  hidden: true
+  proxies:
+  - 🚀 默认代理
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - ♻️ 其他节点自动
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🇺🇲 美国节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 直连
+- name: 🔯 香港故转
+  type: fallback
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
+- name: 🔯 日本故转
+  type: fallback
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
+- name: 🔯 狮城故转
+  type: fallback
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?i)新加坡|坡|狮城|SG|Singapore
+- name: 🔯 美国故转
+  type: fallback
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
+- name: 🌐 全部节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  hidden: true
+- name: 🔯 其他节点故转
+  type: fallback
+  include-all: true
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|最新官网|客服|邮箱|剩余|到期|直连
+  hidden: true
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+- name: 🔯 高倍速率故转
+  type: fallback
+  include-all: true
+  filter: (?i)高倍|3\s*[x×倍]|三倍
+  hidden: true
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+- name: ♻️ 自动选择
+  type: url-test
+  hidden: false
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: ^((?!(直连)).)*$
+- name: ♻️ 香港自动
+  type: url-test
+  hidden: false
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
+- name: ♻️ 日本自动
+  type: url-test
+  hidden: false
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
+- name: ♻️ 美国自动
+  type: url-test
+  hidden: false
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
+- name: ♻️ 狮城自动
+  type: url-test
+  hidden: false
+  include-all: true
+  exclude-filter: (?i)高倍|3\s*[x×倍]|三倍
+  tolerance: 20
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?i)新加坡|坡|狮城|SG|Singapore
+- name: ♻️ 高倍速率自动
+  type: url-test
+  include-all: true
+  filter: (?i)高倍|3\s*[x×倍]|三倍
+  hidden: false
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 20
+- name: ♻️ 其他节点自动
+  type: url-test
+  include-all: true
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|最新官网|客服|邮箱|剩余|到期|直连
+  hidden: false
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 20
 
-# 规则匹配
+# 路由规则在本文件直接维护；第一条为本地域名 16666 端口直连。
 rules:
-  # Immortal 项目规则；日本优先站点保留独立策略
-  - RULE-SET,immortal-japan,📰 Immortal-日本优先
-  - RULE-SET,immortal-proxy,📰 Immortal
-  # 成人内容专属路由规则 (放在前面优先匹配)
-  - RULE-SET,adult-sites,🍑 成人内容 (日本优先)
-  - RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
+- AND,((DOMAIN-SUFFIX,example.com),(DST-PORT,16666)),DIRECT
+- RULE-SET,immortal-japan,📰 Immortal-日本优先
+- RULE-SET,immortal-proxy,📰 Immortal
+- RULE-SET,adult-sites,🍑 成人内容 (日本优先)
+- RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
+- RULE-SET,google-ai,♻️ 美国自动
+- RULE-SET,moviepilot-proxy,🎬 MoviePilot
+- RULE-SET,hongkong-proxy,♻️ 香港自动
+- RULE-SET,shicheng-proxy,♻️ 狮城自动
+- RULE-SET,japan-proxy,♻️ 日本自动
+- RULE-SET,direct_domain,直连
+- RULE-SET,private_ip,直连
+- RULE-SET,private_domain,直连
+- RULE-SET,ai,🤖 ChatGPT
+- RULE-SET,github_domain,👨🏿‍💻 GitHub
+- RULE-SET,youtube_domain,📹 YouTube
+- RULE-SET,google_domain,🍀 Google
+- RULE-SET,onedrive_domain,🐬 OneDrive
+- RULE-SET,microsoft_domain,🪟 Microsoft
+- RULE-SET,apple_domain,直连
+- RULE-SET,tiktok_domain,🎵 TikTok
+- RULE-SET,telegram_domain,📲 Telegram
+- RULE-SET,netflix_domain,🎥 NETFLIX
+- RULE-SET,paypal_domain,💶 PayPal
+- RULE-SET,apple_ip,直连,no-resolve
+- RULE-SET,google_ip,🍀 Google,no-resolve
+- RULE-SET,netflix_ip,🎥 NETFLIX,no-resolve
+- RULE-SET,telegram_ip,📲 Telegram,no-resolve
+- RULE-SET,geolocation-!cn,🚀 默认代理
+- RULE-SET,cn_domain,直连
+- RULE-SET,cn_ip,直连
+- MATCH,🐟 漏网之鱼
 
-  # 基础应用分流
-  - RULE-SET,google-ai,♻️ 美国自动
-  - RULE-SET,moviepilot-proxy,🎬 MoviePilot
-  - RULE-SET,hongkong-proxy,♻️ 香港自动
-  - RULE-SET,shicheng-proxy,♻️ 狮城自动
-  - RULE-SET,japan-proxy,♻️ 日本自动
-  - RULE-SET,direct_domain,直连
-  - RULE-SET,private_ip,直连
-  - RULE-SET,private_domain,直连
-  - RULE-SET,ai,🤖 ChatGPT
-  - RULE-SET,github_domain,👨🏿‍💻 GitHub
-  - RULE-SET,youtube_domain,📹 YouTube
-  - RULE-SET,google_domain,🍀 Google
-  - RULE-SET,onedrive_domain,🐬 OneDrive
-  - RULE-SET,microsoft_domain,🪟 Microsoft
-  - RULE-SET,apple_domain,直连
-  - RULE-SET,tiktok_domain,🎵 TikTok
-  - RULE-SET,telegram_domain,📲 Telegram
-  - RULE-SET,netflix_domain,🎥 NETFLIX
-  - RULE-SET,paypal_domain,💶 PayPal
-  
-  # IP 规则防泄漏
-  - RULE-SET,apple_ip,直连,no-resolve
-  - RULE-SET,google_ip,🍀 Google,no-resolve
-  - RULE-SET,netflix_ip,🎥 NETFLIX,no-resolve
-  - RULE-SET,telegram_ip,📲 Telegram,no-resolve
-  
-  # 全局地理位置兜底分流
-  - RULE-SET,geolocation-!cn,🚀 默认代理
-  - RULE-SET,cn_domain,直连
-  - RULE-SET,cn_ip,直连
-  - MATCH,🐟 漏网之鱼
-
-# 规则集
 rule-anchor:
   ip: &ip {type: http, interval: 86400, behavior: ipcidr, format: mrs}
   domain: &domain {type: http, interval: 86400, behavior: domain, format: mrs}
   class: &class {type: http, interval: 86400, behavior: classical, format: text}
-rule-providers: 
-  immortal-proxy: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/immortal-proxy.list"}
-  immortal-japan: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/immortal-japan.list"}
-  adult-sites: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/adult-sites.list"}
-  adult-no-japan: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/adult-no-japan.list"}
-  hongkong-proxy: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/hongkong-proxy.list"}
-  japan-proxy: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/japan-proxy.list"}
-  shicheng-proxy: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/shicheng-proxy.list"}
-  direct_domain: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/Direct.list"}
-  private_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs"}
-  ai: {  <<: *domain, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs" }
-  youtube_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs"}
-  google_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs"}
-  github_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs"}
-  telegram_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs"}
-  netflix_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs"}
-  paypal_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.mrs"}
-  onedrive_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs"}
-  microsoft_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs"}
-  apple_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.mrs"}
-  tiktok_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs"}
-  geolocation-!cn: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs"}
-  cn_domain: { <<: *domain, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs"}
-  private_ip: {<<: *ip, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/private.mrs"}
-  cn_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs"}
-  google_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs"}
-  telegram_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs"}
-  netflix_ip: { <<: *ip, url: "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs"}
-  apple_ip: {<<: *ip, url: "https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/apple.mrs"}
-  moviepilot-proxy: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/moviepilot-proxy.list"}
-  google-ai: { <<: *class, url: "https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/google-ai.list"}
+rule-providers:
+  adult-sites:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/adult-sites.list
+  adult-no-japan:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/adult-no-japan.list
+  hongkong-proxy:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/hongkong-proxy.list
+  japan-proxy:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/japan-proxy.list
+  shicheng-proxy:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/shicheng-proxy.list
+  direct_domain:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/Direct.list
+  private_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/private.mrs
+  ai:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geosite/category-ai-!cn.mrs
+  youtube_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/youtube.mrs
+  google_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/google.mrs
+  github_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/github.mrs
+  telegram_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/telegram.mrs
+  netflix_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/netflix.mrs
+  paypal_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/paypal.mrs
+  onedrive_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/onedrive.mrs
+  microsoft_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/microsoft.mrs
+  apple_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/apple-cn.mrs
+  tiktok_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/tiktok.mrs
+  geolocation-!cn:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/geolocation-!cn.mrs
+  cn_domain:
+    type: http
+    interval: 86400
+    behavior: domain
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/cn.mrs
+  private_ip:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo/geoip/private.mrs
+  cn_ip:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/cn.mrs
+  google_ip:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/google.mrs
+  telegram_ip:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/telegram.mrs
+  netflix_ip:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geoip/netflix.mrs
+  apple_ip:
+    type: http
+    interval: 86400
+    behavior: ipcidr
+    format: mrs
+    url: https://github.com/MetaCubeX/meta-rules-dat/raw/refs/heads/meta/geo-lite/geoip/apple.mrs
+  moviepilot-proxy:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/moviepilot-proxy.list
+  google-ai:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/google-ai.list
+  immortal-proxy:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/immortal-proxy.list
+  immortal-japan:
+    type: http
+    interval: 86400
+    behavior: classical
+    format: text
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/immortal-japan.list
