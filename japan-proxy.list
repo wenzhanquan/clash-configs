@@ -1,2 +1,2 @@
-# 自己的日本代理规则（adult-sites.list 中已覆盖的站点不在此重复）
+# 自己的日本代理规则（jp-media.list 中已覆盖的站点不在此重复）
 DOMAIN-SUFFIX,amazon.co.jp

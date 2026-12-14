@@ -469,8 +469,8 @@ proxy-groups:
 
 rules:
 - AND,((DOMAIN-SUFFIX,example.com),(DST-PORT,16666)),DIRECT
-- RULE-SET,adult-sites,📺 日区资源
-- RULE-SET,adult-no-japan,📺 非日资源
+- RULE-SET,jp-media,📺 日区资源
+- RULE-SET,non-jp-media,📺 非日资源
 - RULE-SET,ai-proxy,🤖 AI
 - RULE-SET,moviepilot-proxy,🎬 MoviePilot
 - RULE-SET,hongkong-proxy,♻️ 香港自动
@@ -500,18 +500,18 @@ rules:
 - MATCH,🐟 漏网之鱼
 
 rule-providers:
-  adult-sites:
+  jp-media:
     type: http
     interval: 86400
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/adult-sites.list
-  adult-no-japan:
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/jp-media.list
+  non-jp-media:
     type: http
     interval: 86400
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/adult-no-japan.list
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/non-jp-media.list
   hongkong-proxy:
     type: http
     interval: 86400
