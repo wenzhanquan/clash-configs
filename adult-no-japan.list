@@ -1,3 +1,9 @@
+# 屏蔽日本 / 非日本优先的成人站点（含原 Immortal 色花堂 / 98堂等资源）
 DOMAIN-SUFFIX,missav123.com
 DOMAIN-SUFFIX,avmoo.website
 DOMAIN-SUFFIX,stripchat.cam
+DOMAIN-SUFFIX,hxmmdd.com
+DOMAIN-KEYWORD,sehuatang
+DOMAIN-KEYWORD,98tang
+DOMAIN-SUFFIX,98sehua.com
+DOMAIN-SUFFIX,98sq.org

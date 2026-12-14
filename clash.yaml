@@ -243,17 +243,6 @@ proxy-groups:
   - 🔯 狮城故转
   - 🔯 美国故转
   - 直连
-- name: 📰 Immortal
-  type: select
-  proxies:
-  - ♻️ 香港自动
-  - 🔯 香港故转
-  - 🇭🇰 香港节点
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - 🚀 默认代理
-  - 🌐 全部节点
 - name: 🍑 成人内容 (日本优先)
   type: select
   proxies:
@@ -480,7 +469,6 @@ proxy-groups:
 
 rules:
 - AND,((DOMAIN-SUFFIX,example.com),(DST-PORT,16666)),DIRECT
-- RULE-SET,immortal-proxy,📰 Immortal
 - RULE-SET,adult-sites,🍑 成人内容 (日本优先)
 - RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
 - RULE-SET,ai-proxy,🤖 AI
@@ -680,9 +668,3 @@ rule-providers:
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/ai-proxy.list
-  immortal-proxy:
-    type: http
-    interval: 86400
-    behavior: classical
-    format: text
-    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/immortal-proxy.list
