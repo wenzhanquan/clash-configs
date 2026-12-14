@@ -178,24 +178,47 @@ proxy-groups:
   - 🌍 其他节点
   - 🌐 全部节点
   - 直连
-- name: 🤖google&AI
+- name: 🤖 AI
   type: select
   proxies:
-  - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
   - 🔯 美国故转
+  - ♻️ 美国自动
+  - 🚀 默认代理
+  - 🔯 狮城故转
+  - 🔯 日本故转
+  - 🔯 香港故转
+  - 🔯 其他节点故转
+  - ♻️ 自动选择
+  - ♻️ 狮城自动
+  - ♻️ 日本自动
+  - ♻️ 香港自动
+  - ♻️ 其他节点自动
+  - 🇺🇲 美国节点
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
+  - 🌍 其他节点
+  - 🌐 全部节点
+  - 高倍速率节点
+  - 直连
+- name: 🍀 Google
+  type: select
+  proxies:
+  - ♻️ 狮城自动
+  - ♻️ 日本自动
+  - 🚀 默认代理
+  - 🔯 狮城故转
+  - 🔯 日本故转
+  - 🔯 美国故转
+  - 🔯 香港故转
   - 🔯 其他节点故转
   - ♻️ 自动选择
   - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
   - ♻️ 美国自动
   - ♻️ 其他节点自动
-  - 🇭🇰 香港节点
-  - 🇯🇵 日本节点
   - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇭🇰 香港节点
   - 🇺🇲 美国节点
   - 🌍 其他节点
   - 🌐 全部节点
@@ -385,7 +408,7 @@ proxy-groups:
 - name: ♻️ 其他节点自动
   type: url-test
   include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|\bus\b|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
   hidden: false
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -406,7 +429,7 @@ proxy-groups:
   type: select
   include-all: true
   exclude-filter: (?i)高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
-  filter: (?i)美|us|unitedstates|united states
+  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
 - name: 🇸🇬 狮城节点
   type: select
   include-all: true
@@ -419,7 +442,7 @@ proxy-groups:
 - name: 🌍 其他节点
   type: select
   include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|\bus\b|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
 - name: 🌐 全部节点
   type: select
   include-all: true
@@ -464,7 +487,7 @@ proxy-groups:
 - name: 🔯 其他节点故转
   type: fallback
   include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|us|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|\bus\b|united.?states|新加坡|坡|狮城|sg|singapore|高倍|3\s*[x×倍]|三倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
   hidden: true
   url: https://www.gstatic.com/generate_204
   interval: 300
@@ -574,7 +597,7 @@ rules:
 - RULE-SET,immortal-proxy,📰 Immortal
 - RULE-SET,adult-sites,🍑 成人内容 (日本优先)
 - RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
-- RULE-SET,google-ai,🤖google&AI
+- RULE-SET,google-ai,🤖 AI
 - RULE-SET,moviepilot-proxy,🎬 MoviePilot
 - RULE-SET,hongkong-proxy,♻️ 香港自动
 - RULE-SET,shicheng-proxy,♻️ 狮城自动
@@ -582,10 +605,10 @@ rules:
 - RULE-SET,direct_domain,直连
 - RULE-SET,private_ip,直连
 - RULE-SET,private_domain,直连
-- RULE-SET,ai,🤖google&AI
+- RULE-SET,ai,🤖 AI
 - RULE-SET,github_domain,👨🏿‍💻 GitHub
 - RULE-SET,youtube_domain,📹 YouTube
-- RULE-SET,google_domain,🤖google&AI
+- RULE-SET,google_domain,🍀 Google
 - RULE-SET,onedrive_domain,🐬 OneDrive
 - RULE-SET,microsoft_domain,🪟 Microsoft
 - RULE-SET,apple_domain,直连
@@ -594,7 +617,7 @@ rules:
 - RULE-SET,netflix_domain,🎥 NETFLIX
 - RULE-SET,paypal_domain,💶 PayPal
 - RULE-SET,apple_ip,直连,no-resolve
-- RULE-SET,google_ip,🤖google&AI,no-resolve
+- RULE-SET,google_ip,🍀 Google,no-resolve
 - RULE-SET,netflix_ip,🎥 NETFLIX,no-resolve
 - RULE-SET,telegram_ip,📲 Telegram,no-resolve
 - RULE-SET,geolocation-!cn,🚀 默认代理
