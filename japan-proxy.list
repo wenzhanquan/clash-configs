@@ -1,5 +1,2 @@
-# 自己的规则
-DOMAIN-SUFFIX,dmm.co.jp
-DOMAIN-SUFFIX,mgstage.com
+# 自己的日本代理规则（adult-sites.list 中已覆盖的站点不在此重复）
 DOMAIN-SUFFIX,amazon.co.jp
-DOMAIN-SUFFIX,avsox.click
