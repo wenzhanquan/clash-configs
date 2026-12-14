@@ -598,7 +598,7 @@ rules:
 - RULE-SET,immortal-proxy,📰 Immortal
 - RULE-SET,adult-sites,🍑 成人内容 (日本优先)
 - RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
-- RULE-SET,google-ai,🤖 AI
+- RULE-SET,ai-proxy,🤖 AI
 - RULE-SET,moviepilot-proxy,🎬 MoviePilot
 - RULE-SET,hongkong-proxy,♻️ 香港自动
 - RULE-SET,shicheng-proxy,♻️ 狮城自动
@@ -789,12 +789,12 @@ rule-providers:
     behavior: classical
     format: text
     url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/moviepilot-proxy.list
-  google-ai:
+  ai-proxy:
     type: http
     interval: 86400
     behavior: classical
     format: text
-    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/google-ai.list
+    url: https://raw.githubusercontent.com/wenzhanquan/clash-configs/main/ai-proxy.list
   immortal-proxy:
     type: http
     interval: 86400

@@ -1,3 +1,4 @@
+# 自定义 AI 服务及关联鉴权域名（Google AI / Antigravity / Meta Muse 等）；统一走 🤖 AI 分组。
 DOMAIN-SUFFIX,gemini.google.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
 DOMAIN-SUFFIX,generativelanguage.googleapis.com
