@@ -115,182 +115,153 @@ dns:
     - https://dns.alidns.com/dns-query#h3=true
  
 # 出站策略
-# 分组在本文件直接维护：常用服务 → 地区 → 自动选择；GLOBAL 由内核追加。
+# 面板展示顺序：核心/常用业务分组 → 手动地区节点（方便故障时手动切换）→ 🌐 全部节点（全局测速与故障总览）
+# 纯自动测速（♻️）与故障转移（🔯）设为 hidden: true，减少主界面冗余卡片，仍在各业务分组内正常可选。
 proxy-groups:
+# ==================== 一、核心与常用业务分组 ====================
 - name: 🚀 默认代理
   type: select
   proxies:
   - ♻️ 自动选择
+  - 🇺🇲 美国节点
+  - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
+  - 🌍 其他节点
   - ♻️ 香港自动
   - ♻️ 日本自动
   - ♻️ 美国自动
   - ♻️ 狮城自动
-  - ♻️ 高倍速率自动
   - ♻️ 其他节点自动
-  - 🇭🇰 香港节点
-  - 🇯🇵 日本节点
-  - 🇸🇬 狮城节点
-  - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
   - 高倍速率节点
-  - 直连
-- name: 🎬 MoviePilot
-  type: select
-  proxies:
-  - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
-  - 🇭🇰 香港节点
-  - 🇯🇵 日本节点
-  - 🇸🇬 狮城节点
-  - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
-  - 直连
-- name: 📹 YouTube
-  type: select
-  proxies:
-  - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
-  - 🇭🇰 香港节点
-  - 🇯🇵 日本节点
-  - 🇸🇬 狮城节点
-  - 🇺🇲 美国节点
-  - 🌍 其他节点
+  - ♻️ 高倍速率自动
   - 🌐 全部节点
   - 直连
 - name: 🤖 AI
   type: select
   proxies:
   - 🔯 美国故转
-  - ♻️ 美国自动
-  - 🚀 默认代理
-  - 🔯 狮城故转
-  - 🔯 日本故转
-  - 🔯 香港故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 狮城自动
-  - ♻️ 日本自动
-  - ♻️ 香港自动
-  - ♻️ 其他节点自动
   - 🇺🇲 美国节点
-  - 🇸🇬 狮城节点
+  - ♻️ 美国自动
   - 🇯🇵 日本节点
-  - 🇭🇰 香港节点
+  - 🔯 日本故转
+  - ♻️ 日本自动
   - 🌍 其他节点
-  - 🌐 全部节点
+  - 🔯 其他节点故转
   - 高倍速率节点
-  - 直连
 - name: 🍀 Google
   type: select
   proxies:
   - ♻️ 狮城自动
+  - 🇸🇬 狮城节点
   - ♻️ 日本自动
-  - 🚀 默认代理
+  - 🇯🇵 日本节点
+  - ♻️ 美国自动
+  - 🇺🇲 美国节点
   - 🔯 狮城故转
   - 🔯 日本故转
   - 🔯 美国故转
-  - 🔯 香港故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
-  - 🇸🇬 狮城节点
-  - 🇯🇵 日本节点
+  - 🚀 默认代理
+- name: 📹 YouTube
+  type: select
+  proxies:
+  - 🚀 默认代理
   - 🇭🇰 香港节点
+  - 🇯🇵 日本节点
+  - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
   - 🌍 其他节点
-  - 🌐 全部节点
-  - 高倍速率节点
   - 直连
 - name: 👨🏿‍💻 GitHub
   type: select
   proxies:
   - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
   - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
   - 直连
 - name: 📲 Telegram
   type: select
   proxies:
   - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
+  - 🇸🇬 狮城节点
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
-  - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
-  - 直连
+  - ♻️ 狮城自动
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 美国自动
+  - 🔯 狮城故转
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 美国故转
 - name: 🎥 NETFLIX
   type: select
   proxies:
   - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
+  - 🇸🇬 狮城节点
+  - 🇯🇵 日本节点
+  - 🇺🇲 美国节点
+  - 🇭🇰 香港节点
   - ♻️ 狮城自动
+  - ♻️ 日本自动
   - ♻️ 美国自动
-  - ♻️ 其他节点自动
+  - ♻️ 香港自动
+  - 🌍 其他节点
+- name: 🎬 MoviePilot
+  type: select
+  proxies:
+  - 🚀 默认代理
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
   - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
+  - ♻️ 香港自动
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - 🔯 香港故转
+  - 🔯 日本故转
+  - 🔯 狮城故转
+  - 🔯 美国故转
   - 直连
+- name: 📰 Immortal
+  type: select
+  proxies:
+  - ♻️ 香港自动
+  - 🔯 香港故转
+  - 🇭🇰 香港节点
+  - ♻️ 日本自动
+  - ♻️ 狮城自动
+  - ♻️ 美国自动
+  - 🚀 默认代理
+  - 🌐 全部节点
+- name: 📰 Immortal-日本优先
+  type: select
+  proxies:
+  - 🇯🇵 日本节点
+  - ♻️ 日本自动
+  - 🔯 日本故转
+  - 🚀 默认代理
+  - 🌐 全部节点
 - name: 🍑 成人内容 (日本优先)
   type: select
   proxies:
@@ -317,105 +288,19 @@ proxy-groups:
   proxies:
   - 🚀 默认代理
   - 直连
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
   - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
   - 🌍 其他节点
-  - 🌐 全部节点
-- name: 📰 Immortal
-  type: select
-  proxies:
-  - ♻️ 香港自动
-  - 🔯 香港故转
-  - 🇭🇰 香港节点
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - 🚀 默认代理
-  - 🌐 全部节点
-- name: 📰 Immortal-日本优先
-  type: select
-  proxies:
-  - 🇯🇵 日本节点
-  - ♻️ 日本自动
-  - 🔯 日本故转
-  - 🚀 默认代理
-  - 🌐 全部节点
-- name: ♻️ 自动选择
-  type: url-test
-  hidden: false
-  include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
-  tolerance: 50
-  interval: 300
-  url: https://www.gstatic.com/generate_204
-  filter: ^((?!(直连)).)*$
-- name: ♻️ 香港自动
-  type: url-test
-  hidden: false
-  include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
-  tolerance: 50
-  interval: 300
-  url: https://www.gstatic.com/generate_204
-  filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
-- name: ♻️ 日本自动
-  type: url-test
-  hidden: false
-  include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
-  tolerance: 50
-  interval: 300
-  url: https://www.gstatic.com/generate_204
-  filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
-- name: ♻️ 美国自动
-  type: url-test
-  hidden: false
-  include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
-  tolerance: 50
-  interval: 300
-  url: https://www.gstatic.com/generate_204
-  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
-- name: ♻️ 狮城自动
-  type: url-test
-  hidden: false
-  include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
-  tolerance: 50
-  interval: 300
-  url: https://www.gstatic.com/generate_204
-  filter: (?i)新加坡|坡|狮城|SG|Singapore
-- name: ♻️ 高倍速率自动
-  type: url-test
-  include-all: true
-  filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍
-  hidden: false
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
-- name: ♻️ 其他节点自动
-  type: url-test
-  include-all: true
-  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|\bus\b|united.?states|新加坡|坡|狮城|sg|singapore|高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
-  hidden: false
-  url: https://www.gstatic.com/generate_204
-  interval: 300
-  tolerance: 50
+  - ♻️ 自动选择
 
-# 路由规则在本文件直接维护；第一条为本地域名 16666 端口直连。
+# ==================== 二、手动地区与高倍节点分组 ====================
+- name: 🇺🇲 美国节点
+  type: select
+  include-all: true
+  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
+  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
 - name: 🇭🇰 香港节点
   type: select
   include-all: true
@@ -426,32 +311,92 @@ proxy-groups:
   include-all: true
   exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
   filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
-- name: 🇺🇲 美国节点
-  type: select
-  include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
-  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
 - name: 🇸🇬 狮城节点
   type: select
   include-all: true
   exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
   filter: (?i)新加坡|坡|狮城|SG|Singapore
-- name: 高倍速率节点
-  type: select
-  include-all: true
-  filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍
 - name: 🌍 其他节点
   type: select
   include-all: true
   exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|\bus\b|united.?states|新加坡|坡|狮城|sg|singapore|高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+- name: 高倍速率节点
+  type: select
+  include-all: true
+  filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍
+
+# ==================== 三、全局节点总览（放在可见列表最后） ====================
 - name: 🌐 全部节点
   type: select
   include-all: true
-  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
+  exclude-filter: (?i)】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  hidden: false
+
+# ==================== 四、后台自动测速 / 故障转移 / 低频服务分组（默认隐藏） ====================
+- name: ♻️ 自动选择
+  type: url-test
   hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  tolerance: 50
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: ^((?!(直连)).)*$
+- name: ♻️ 香港自动
+  type: url-test
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
+- name: ♻️ 日本自动
+  type: url-test
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
+- name: ♻️ 美国自动
+  type: url-test
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?=.*(美|US|(?i)States|America))^((?!(港|台|日|韩|新|加|马|英|法|德|土|泰)).)*$
+- name: ♻️ 狮城自动
+  type: url-test
+  hidden: true
+  include-all: true
+  exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
+  tolerance: 50
+  interval: 300
+  url: https://www.gstatic.com/generate_204
+  filter: (?i)新加坡|坡|狮城|SG|Singapore
+- name: ♻️ 高倍速率自动
+  type: url-test
+  include-all: true
+  filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍
+  hidden: true
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
+- name: ♻️ 其他节点自动
+  type: url-test
+  include-all: true
+  exclude-filter: (?i)港|hk|hong.?kong|日|jp|japan|美|\bus\b|united.?states|新加坡|坡|狮城|sg|singapore|高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入|直连
+  hidden: true
+  url: https://www.gstatic.com/generate_204
+  interval: 300
+  tolerance: 50
 - name: 🔯 香港故转
   type: fallback
-  hidden: false
+  hidden: true
   include-all: true
   exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
   tolerance: 50
@@ -460,7 +405,7 @@ proxy-groups:
   filter: (?=.*(港|HK|(?i)Hong))^((?!(台|日|韩|新|深|美|加|马|英|法|德|土|泰)).)*$
 - name: 🔯 日本故转
   type: fallback
-  hidden: false
+  hidden: true
   include-all: true
   exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
   tolerance: 50
@@ -469,7 +414,7 @@ proxy-groups:
   filter: (?=.*(日|JP|(?i)Japan))^((?!(港|台|韩|新|美|加|马|英|法|德|土|泰)).)*$
 - name: 🔯 狮城故转
   type: fallback
-  hidden: false
+  hidden: true
   include-all: true
   exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
   tolerance: 50
@@ -478,7 +423,7 @@ proxy-groups:
   filter: (?i)新加坡|坡|狮城|SG|Singapore
 - name: 🔯 美国故转
   type: fallback
-  hidden: false
+  hidden: true
   include-all: true
   exclude-filter: (?i)高倍|(?<![0-9.])(?:[2-9]\d*|[1-9]\d+|1\.[1-9]\d*)(?:\.\d+)?\s*[x×倍]|二倍|三倍|四倍|五倍|支持AI|】\s*官网|最新官网|客服|邮箱|剩余|到期|套餐|重新导入
   tolerance: 50
@@ -504,92 +449,41 @@ proxy-groups:
   hidden: true
   proxies:
   - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
   - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
   - 直连
 - name: 🪟 Microsoft
   type: select
   hidden: true
   proxies:
   - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
   - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
   - 直连
 - name: 🎵 TikTok
   type: select
   hidden: true
   proxies:
-  - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
-  - 🇭🇰 香港节点
   - 🇯🇵 日本节点
-  - 🇸🇬 狮城节点
   - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
-  - 直连
+  - 🇸🇬 狮城节点
+  - ♻️ 日本自动
+  - ♻️ 美国自动
+  - ♻️ 狮城自动
+  - 🚀 默认代理
 - name: 💶 PayPal
   type: select
   hidden: true
   proxies:
   - 🚀 默认代理
-  - 🔯 香港故转
-  - 🔯 日本故转
-  - 🔯 狮城故转
-  - 🔯 美国故转
-  - 🔯 其他节点故转
-  - ♻️ 自动选择
-  - ♻️ 香港自动
-  - ♻️ 日本自动
-  - ♻️ 狮城自动
-  - ♻️ 美国自动
-  - ♻️ 其他节点自动
+  - 🇺🇲 美国节点
+  - 🇸🇬 狮城节点
   - 🇭🇰 香港节点
   - 🇯🇵 日本节点
-  - 🇸🇬 狮城节点
-  - 🇺🇲 美国节点
-  - 🌍 其他节点
-  - 🌐 全部节点
   - 直连
 
 rules:
