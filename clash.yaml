@@ -243,7 +243,7 @@ proxy-groups:
   - 🔯 狮城故转
   - 🔯 美国故转
   - 直连
-- name: 🍑 成人内容 (日本优先)
+- name: 📺 日区资源
   type: select
   proxies:
   - 🇯🇵 日本节点
@@ -251,7 +251,7 @@ proxy-groups:
   - ♻️ 日本自动
   - 🚀 默认代理
   - 🌐 全部节点
-- name: 🚫 成人内容 (屏蔽日本)
+- name: 📺 非日资源
   type: select
   proxies:
   - 🇭🇰 香港节点
@@ -469,8 +469,8 @@ proxy-groups:
 
 rules:
 - AND,((DOMAIN-SUFFIX,example.com),(DST-PORT,16666)),DIRECT
-- RULE-SET,adult-sites,🍑 成人内容 (日本优先)
-- RULE-SET,adult-no-japan,🚫 成人内容 (屏蔽日本)
+- RULE-SET,adult-sites,📺 日区资源
+- RULE-SET,adult-no-japan,📺 非日资源
 - RULE-SET,ai-proxy,🤖 AI
 - RULE-SET,moviepilot-proxy,🎬 MoviePilot
 - RULE-SET,hongkong-proxy,♻️ 香港自动
